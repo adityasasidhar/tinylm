@@ -1,0 +1,12 @@
+[project]
+name = "tiny-vision"
+version = "0.1.0"
+description = "A small multimodal causal LM with a Qwen3.5-style GDN/GQA trunk"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.1",
+    "torch>=2.13.0",
+    "torchvision>=0.28.0",
+    "transformers>=4.44",
+]

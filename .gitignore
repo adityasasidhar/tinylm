@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Tokenized datasets (regenerate with: python train.py prepare)
+data/
+*.bin
+
+# Checkpoints and run outputs
+runs/
+*.pt
+*.pth
